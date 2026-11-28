@@ -1,37 +1,118 @@
-# Hi, I'm Aabida 👋
-**Data Analyst** | B.Sc. Computer Science, University of Mumbai (CGPA 8.78)
+# Hi, I'm Aabida Irfan Shaikh 👋
 
-I turn raw data into clear, decision-ready insights.
+### Data Analyst | Power BI | SQL | Python | Excel
 
-## 🔧 Tech Stack
-**Data Analysis:** Exploratory Data Analysis (EDA), data cleaning, data transformation, RFM analysis, cohort analysis, customer 
-segmentation
-**BI & Visualisation:** Power BI, DAX, Power Query, Microsoft Excel (PivotTables, charts, slicers, formulas), Tableau (basic)
-**Programming:** Python (Pandas, NumPy, Matplotlib, Seaborn, scikit-learn), Java
-**Databases:** SQL, MySQL (joins, stored procedures, functions, triggers), SQLite
-**Tools & Frameworks:** Git, GitHub, Jupyter Notebook, Django, Flask, JDBC, HTML, CSS, Bootstrap
+I am a Computer Science graduate from the University of Mumbai with a strong interest in Data Analytics and Business Intelligence.
 
-## 📊 Featured Projects
-- **[Netflix Movies & TV Shows – Content Analysis Dashboard](https://github.com/abida2005/netflix-content-insights-powerbi.git)**:Power BI dashboard on [Netflix Dataset].
-- What I did: 
-✅ Cleaned messy data in Power Query (found and fixed 2 corrupted rows that were breaking my totals) 
-✅ Built DAX measures for the KPIs 
-✅ Designed an interactive dashboard with filters for type, rating, country and genre
+I enjoy working with data to uncover meaningful patterns, build interactive dashboards, and transform raw information into actionable business insights.
 
-Here's what the data says:
-🎬 70% of the catalog is movies, 30% is TV shows
-🌍 The US leads with 3,689 titles, then India and the UK
-🎭 Drama, International Movies and Comedy lead the genres
-🔞 TV-MA is the most common rating
-📈 Titles added per year peaked around 2019
+My focus is on combining analytical thinking, technical skills, and business understanding to solve real-world problems.
 
-## 🎓 Certifications
-**Data Analytics:** Deloitte Data Analytics Job Simulation (Jul 2025) · BCG X Data Science Job Simulation (Oct 2026) · HP LIFE Data Science 
-& Analytics (Apr 2026)
-**Python & Big Data:** NPTEL Python for Data Science, IIT Madras (2024) · NPTEL Big Data Computing, IIT Kanpur (2025) · CS50’s Intro to 
-Programming with Python (Sep 2026)
-**Cloud & Tools:** Google Cloud Skills Boost: AI-Powered F1 Analytics Agent Lab; Gemini Enterprise Agent Ready (Aug 2026) · 
-**freeCodeCamp:** Git and GitHub for Beginners (Jul 2026
+---
 
-## 📫 Connect
-[LinkedIn](https://www.linkedin.com/in/aabida-irfan-shaikh-aa9a42308/) · aabidashaikh1110@gmail.com
+### 👩‍💻 About Me
+
+- 🎓 B.Sc. Computer Science Graduate – University of Mumbai
+- 📊 Interested in Data Analytics, Business Intelligence and Data Visualization
+- 🔍 Experienced in data cleaning, exploratory data analysis and customer analytics projects
+- 💡 Exploring Machine Learning and its applications in business problems
+- 🌱 Continuously learning SQL, Python, Power BI and analytical problem-solving
+- 🎯 Aspiring Data Analyst, looking to grow through practical projects and real-world challenges
+
+---
+
+### 🛠️ Technical Skills
+
+**Data Analytics & Visualization**
+- Exploratory Data Analysis (EDA)
+- Data Cleaning and Transformation
+- Customer Segmentation (RFM Analysis)
+- Cohort Analysis
+- Power BI, DAX, Power Query
+- Microsoft Excel
+- Tableau
+
+**Programming & Databases**
+- Python (Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn)
+- SQL, MySQL, SQLite
+- Java
+
+**Tools & Technologies**
+- Git & GitHub
+- Jupyter Notebook
+- Django
+- Flask
+- HTML, CSS, Bootstrap
+
+---
+
+### 🚀 Featured Projects
+
+#### 1. ShoplyticsHub – Customer Analytics System
+A Django-based customer analytics platform designed to help small shopkeepers understand customer purchasing behaviour.
+
+**Key Features:**
+- RFM analysis and customer segmentation
+- Customer churn prediction
+- Cohort analysis and retention insights
+- Interactive analytics dashboard
+- Downloadable PDF reports
+- Multi-shop support
+
+**Tech Stack:** Python, Django, Pandas, Scikit-learn, SQLite, Bootstrap, Chart.js
+
+🔗 [View Project](https://github.com/abida2005/Customer-Analytics)
+
+#### 2. UPI Fraud Detection using Machine Learning
+A web-based application designed to identify potentially fraudulent UPI transactions using machine learning.
+
+**Key Features:**
+- Fraud detection and classification
+- Fraud probability insights
+- Web-based interface
+- Machine learning integration
+
+**Tech Stack:** Python, Flask, HTML, CSS, JavaScript, Machine Learning
+
+🔗 [View Project](https://github.com/abida2005/UPI-Fraud-Detection-)
+
+#### 3. Netflix Content Insights – Power BI Dashboard
+An interactive Power BI dashboard exploring Netflix's content catalogue of 8,807 movies and TV shows.
+
+**Key Features:**
+- Data cleaning and transformation using Power Query
+- Interactive KPI cards and dashboard filters
+- Movie and TV show analysis
+- Country, genre and rating analysis
+- DAX measures and data modelling
+
+**Tech Stack:** Power BI, Power Query, DAX
+
+🔗 [View Project](https://github.com/abida2005/netflix-content-insights-powerbi)
+
+---
+
+### 📜 Certifications & Learning
+
+- Deloitte – Data Analytics Job Simulation
+- BCG X – Data Science Job Simulation
+- NPTEL – Python for Data Science
+- NPTEL – Big Data Computing
+- CS50 – Introduction to Programming with Python
+- HP LIFE – Data Science & Analytics
+- freeCodeCamp – Git and GitHub for Beginners
+- Google Cloud Skills Boost – AI and Analytics Learning Labs
+
+---
+
+### 🤝 Let's Connect
+
+I'm interested in connecting with data professionals, learning from the community, and exploring opportunities in Data Analytics and Business Intelligence.
+
+- 💼 [LinkedIn](https://www.linkedin.com/in/aabida-irfan-shaikh-aa9a42308/)
+- 📧 Email: aabidashaikh1110@gmail.com
+- 🐙 [GitHub](https://github.com/abida2005)
+
+---
+
+⭐ Thanks for visiting my profile! Feel free to explore my repositories and projects.
