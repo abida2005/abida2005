@@ -9,7 +9,6 @@
 - 🎯 Aspiring Data Analyst, looking to grow through practical projects and real-world challenges
 ---
 ### 🛠️ Technical Skills
----
 **Data Analytics & Visualization**
 - Exploratory Data Analysis (EDA)
 - Data Cleaning and Transformation
@@ -31,25 +30,18 @@
 - HTML, CSS, Bootstrap
 ---
 ### 🚀 Featured Projects
-
 #### 1. ShoplyticsHub – Customer Analytics System
 A Django-based customer analytics platform designed to help small shopkeepers understand customer purchasing behaviour.
-
----
 **Tech Stack:** Python, Django, Pandas, Scikit-learn, SQLite, Bootstrap, Chart.js
 🔗 [View Project](https://github.com/abida2005/Customer-Analytics)
 
 #### 2. UPI Fraud Detection using Machine Learning
 A web-based application designed to identify potentially fraudulent UPI transactions using machine learning.
-
----
 **Tech Stack:** Python, Flask, HTML, CSS, JavaScript, Machine Learning
 🔗 [View Project](https://github.com/abida2005/UPI-Fraud-Detection-)
 
 #### 3. Netflix Content Insights – Power BI Dashboard
 An interactive Power BI dashboard exploring Netflix's content catalogue of 8,807 movies and TV shows.
-
----
 **Tech Stack:** Power BI, Power Query, DAX
 🔗 [View Project](https://github.com/abida2005/netflix-content-insights-powerbi)
 
@@ -69,4 +61,3 @@ I'm interested in connecting with data professionals, learning from the communit
 - 💼 [LinkedIn](https://www.linkedin.com/in/aabida-irfan-shaikh-aa9a42308/)
 - 📧 Email: aabidashaikh1110@gmail.com
 - 🐙 [GitHub](https://github.com/abida2005)
----
