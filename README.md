@@ -47,17 +47,16 @@ An interactive Power BI dashboard exploring Netflix's content catalogue of 8,807
 
 ---
 ### 📜 Certifications & Learning
-- Deloitte – Data Analytics Job Simulation
-- BCG X – Data Science Job Simulation
 - NPTEL – Python for Data Science
-- NPTEL – Big Data Computing
+- NPTEL – Big Data Computing 
 - CS50 – Introduction to Programming with Python
-- HP LIFE – Data Science & Analytics
+- Deloitte – Data Analytics Job Simulation
+- BCG X – Data Science Job Simulation- HP LIFE – Data Science & Analytics
 - freeCodeCamp – Git and GitHub for Beginners
 - Google Cloud Skills Boost – AI and Analytics Learning Labs
 ---
 ### 🤝 Let's Connect
 I'm interested in connecting with data professionals, learning from the community, and exploring opportunities in Data Analytics.
-- 💼 [LinkedIn](https://www.linkedin.com/in/aabida-irfan-shaikh-aa9a42308/)
+- 💼 LinkedIn: [LinkedIn](https://www.linkedin.com/in/aabida-irfan-shaikh-aa9a42308/)
 - 📧 Email: aabidashaikh1110@gmail.com
-- 🐙 [GitHub](https://github.com/abida2005)
+- 🐙 GitHub: [GitHub](https://github.com/abida2005)
